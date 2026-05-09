@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EvmMonitor.Core", "EvmMonitor.Core\EvmMonitor.Core.csproj", "{D5EF33E0-345A-4EB6-BCA0-C35B66632E43}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EvmMonitor.Infrastructure", "EvmMonitor.Infrastructure\EvmMonitor.Infrastructure.csproj", "{15D22761-E115-4588-888F-A99CB722953D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EvmMonitor.Application", "EvmMonitor.Application\EvmMonitor.Application.csproj", "{7D788AEE-76E6-4C2E-AC4C-28AF8C98D703}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EvmMonitor.Api", "EvmMonitor.Api\EvmMonitor.Api.csproj", "{A5AE5357-842C-4FFD-8C9B-72E8D43C7070}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D5EF33E0-345A-4EB6-BCA0-C35B66632E43}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D5EF33E0-345A-4EB6-BCA0-C35B66632E43}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D5EF33E0-345A-4EB6-BCA0-C35B66632E43}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D5EF33E0-345A-4EB6-BCA0-C35B66632E43}.Release|Any CPU.Build.0 = Release|Any CPU
+		{15D22761-E115-4588-888F-A99CB722953D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{15D22761-E115-4588-888F-A99CB722953D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{15D22761-E115-4588-888F-A99CB722953D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{15D22761-E115-4588-888F-A99CB722953D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7D788AEE-76E6-4C2E-AC4C-28AF8C98D703}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7D788AEE-76E6-4C2E-AC4C-28AF8C98D703}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7D788AEE-76E6-4C2E-AC4C-28AF8C98D703}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7D788AEE-76E6-4C2E-AC4C-28AF8C98D703}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A5AE5357-842C-4FFD-8C9B-72E8D43C7070}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A5AE5357-842C-4FFD-8C9B-72E8D43C7070}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A5AE5357-842C-4FFD-8C9B-72E8D43C7070}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A5AE5357-842C-4FFD-8C9B-72E8D43C7070}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,48 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="frontend\.vscode\extensions.json" />
+    <Content Include="frontend\node_modules\.vite\deps\package.json" />
+    <Content Include="frontend\node_modules\.vite\deps\_metadata.json" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="frontend\node_modules\%40vue\tsconfig\.github\MAINTENANCE.md" />
+    <None Include="frontend\node_modules\%40vue\tsconfig\.github\workflows\publish.yml" />
+    <None Include="frontend\node_modules\.bin\nanoid" />
+    <None Include="frontend\node_modules\.bin\nanoid.cmd" />
+    <None Include="frontend\node_modules\.bin\nanoid.ps1" />
+    <None Include="frontend\node_modules\.bin\parser" />
+    <None Include="frontend\node_modules\.bin\parser.cmd" />
+    <None Include="frontend\node_modules\.bin\parser.ps1" />
+    <None Include="frontend\node_modules\.bin\rolldown" />
+    <None Include="frontend\node_modules\.bin\rolldown.cmd" />
+    <None Include="frontend\node_modules\.bin\rolldown.ps1" />
+    <None Include="frontend\node_modules\.bin\tsc" />
+    <None Include="frontend\node_modules\.bin\tsc.cmd" />
+    <None Include="frontend\node_modules\.bin\tsc.ps1" />
+    <None Include="frontend\node_modules\.bin\tsserver" />
+    <None Include="frontend\node_modules\.bin\tsserver.cmd" />
+    <None Include="frontend\node_modules\.bin\tsserver.ps1" />
+    <None Include="frontend\node_modules\.bin\vite" />
+    <None Include="frontend\node_modules\.bin\vite.cmd" />
+    <None Include="frontend\node_modules\.bin\vite.ps1" />
+    <None Include="frontend\node_modules\.bin\vue-tsc" />
+    <None Include="frontend\node_modules\.bin\vue-tsc.cmd" />
+    <None Include="frontend\node_modules\.bin\vue-tsc.ps1" />
+    <None Include="frontend\node_modules\.vite\deps\vue.js" />
+    <None Include="frontend\node_modules\.vite\deps\vue.js.map" />
+    <None Include="frontend\node_modules\path-browserify\.github\FUNDING.yml" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="frontend\node_modules\.vite-temp\" />
+  </ItemGroup>
+
+</Project>

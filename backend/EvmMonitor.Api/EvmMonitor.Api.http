@@ -1,0 +1,6 @@
+@EvmMonitor.Api_HostAddress = http://localhost:5029
+
+GET {{EvmMonitor.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

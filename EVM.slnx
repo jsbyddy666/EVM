@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/Backend/">
+    <Project Path="backend/EvmMonitor.Api/EvmMonitor.Api.csproj" />
+    <Project Path="backend/EvmMonitor.Application/EvmMonitor.Application.csproj" />
+    <Project Path="backend/EvmMonitor.Core/EvmMonitor.Core.csproj" />
+    <Project Path="backend/EvmMonitor.Infrastructure/EvmMonitor.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Front/">
+    <Project Path="Front/Front.csproj" />
+  </Folder>
+</Solution>
